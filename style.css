@@ -1,0 +1,64 @@
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #E7E7E7;
+}
+
+.container{
+    border: 2px solid #000;
+    border-radius: 16px;
+    background-color: #121212;
+    width: 400px;
+    padding: 10px;
+}
+
+#display{
+    width: 100%;
+    height: 120px;
+    border-radius: 16px;
+    text-align: right;
+    margin-bottom: 10px;
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button{
+    color: white;
+    background-color: #414141;
+    height: 60px;
+    border-radius: 16px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    opacity: 0.5;
+}
+
+.isequal{
+    grid-column: span 2;
+
+}
+
+.div, .multi, .minus, .plus, .isequal{
+    background-color: #FE9D12;
+}
+
+.c, .del, .per{
+    background-color: #B5B5B5;
+    color: #000;
+}
